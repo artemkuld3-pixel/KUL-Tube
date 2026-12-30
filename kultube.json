@@ -1,0 +1,13 @@
+{
+  "package": {
+    "downloadUrlList_armeabi-v7a": ["https://raw.githubusercontent.com/artemkuld3-pixel/KUL-Tube/main/apk/KUL_Tube_armeabi-v7a.apk"],
+    "downloadUrlList_arm64-v8a": ["https://raw.githubusercontent.com/artemkuld3-pixel/KUL-Tube/main/apk/KUL_Tube_arm64-v8a.apk"],
+    "downloadUrlList": ["https://raw.githubusercontent.com/artemkuld3-pixel/KUL-Tube/main/apk/KUL_Tube.apk"]
+  },
+  "33.07-kul2": {
+    "versionCode": 100002,
+    "changelog": ["Videos can be saved and watched offline", "The app updates itself"],
+    "changelog_de": ["Videos speichern und offline ansehen", "Die App aktualisiert sich selbst"],
+    "changelog_uk": ["Відео можна зберігати й дивитися без інтернету", "Програма оновлюється сама"]
+  }
+}
